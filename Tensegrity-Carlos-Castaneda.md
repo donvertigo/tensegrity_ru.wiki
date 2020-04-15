@@ -1,1 +1,1 @@
-Welcome to the tensegrity_ru wiki!
+[Магические пассы Тенсегрити Карлоса Кастанеды](https://www.tensegrity.moscow)
